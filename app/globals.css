@@ -1,0 +1,79 @@
+body {
+    background-color: #0d0d0d;
+    color: #00ff00;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#app {
+    width: 80%;
+    max-width: 800px;
+    height: 90vh;
+    border: 2px solid #00ff00;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #00ff00;
+    display: flex;
+    flex-direction: column;
+    background-color: #000;
+}
+
+#settings {
+    padding: 20px;
+    text-align: center;
+}
+
+#chatroom {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+#messages {
+    flex-grow: 1;
+    overflow-y: scroll;
+    border: 1px solid #00ff00;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.message {
+    margin-bottom: 10px;
+}
+
+.user-message {
+    text-align: right;
+}
+
+.ai-message {
+    text-align: left;
+}
+
+#input-area {
+    display: flex;
+}
+
+#message-input {
+    flex-grow: 1;
+    background-color: #1a1a1a;
+    border: 1px solid #00ff00;
+    color: #00ff00;
+    padding: 10px;
+}
+
+button {
+    background-color: #00ff00;
+    color: #000;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}

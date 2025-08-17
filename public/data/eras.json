@@ -1,0 +1,29 @@
+{
+    "1995_usa": {
+        "name": "1995, USA",
+        "data": {
+            "events": ["Oklahoma City bombing", "Windows 95 launch", "Toy Story release"],
+            "slang": ["as if", "da bomb", "wassup"],
+            "music": ["Gangsta's Paradise", "Waterfalls", "Creep"],
+            "memes": "n/a (pre-internet meme era)"
+        }
+    },
+    "2005_internet": {
+        "name": "2005, The Internet",
+        "data": {
+            "events": ["YouTube launch", "Hurricane Katrina", "Live 8 concerts"],
+            "slang": ["pwned", "noob", "crunk"],
+            "music": ["Hollaback Girl", "Gold Digger", "Since U Been Gone"],
+            "memes": ["Leeroy Jenkins", "Numa Numa", "All Your Base Are Belong to Us"]
+        }
+    },
+    "2015_global": {
+        "name": "2015, Global",
+        "data": {
+            "events": ["Paris attacks", "discovery of water on Mars", "Star Wars: The Force Awakens"],
+            "slang": ["on fleek", "bae", "lit"],
+            "music": ["Uptown Funk", "Hello", "See You Again"],
+            "memes": ["The Dress (blue/black or white/gold)", "Hotline Bling Drake", "Netflix and chill"]
+        }
+    }
+}
